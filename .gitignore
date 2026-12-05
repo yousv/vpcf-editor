@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Docs/
+src-tauri/target/
+src-tauri/gen/
+.env
+*.key
+*.key.pub

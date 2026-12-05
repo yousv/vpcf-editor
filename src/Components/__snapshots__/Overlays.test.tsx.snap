@@ -1,0 +1,314 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Overlays > renders a confirm dialog with an alternative action 1`] = `
+<body>
+  <div>
+    <div
+      style="position: fixed; inset: 0px; z-index: 40; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.72);"
+    >
+      <button
+        aria-label="Close File changed on disk"
+        style="position: absolute; inset: 0px; border: medium; background: none; cursor: default; padding: 0px;"
+        type="button"
+      />
+      <div
+        aria-label="File changed on disk"
+        aria-modal="true"
+        data-overlay="confirm-dialog"
+        role="dialog"
+        style="position: relative; width: 500px; max-width: calc(100% - 24px); background: rgb(17, 17, 17); border: 1px solid rgb(51, 51, 51); border-radius: 12px; box-shadow: rgba(0, 0, 0, 0.7) 0px 8px 40px; padding: 24px; display: flex; flex-direction: column; gap: 12px;"
+      >
+        <span
+          style="font-size: 17px; font-weight: 600; color: rgb(237, 237, 237);"
+        >
+          File changed on disk
+        </span>
+        <span
+          style="font-size: 14px; color: rgb(102, 102, 102); line-height: 1.5;"
+        >
+          particle.vpcf changed since it was loaded.
+        </span>
+        <div
+          style="display: flex; justify-content: flex-end; gap: 7px;"
+        >
+          <button
+            style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 41px; width: auto; padding: 0px 14px; border-radius: 6px; border: 1px solid rgb(34, 34, 34); font-size: 14px; font-weight: 500; font-family: Geist, Inter, system-ui, sans-serif; letter-spacing: 0.01em; cursor: pointer; opacity: 1; transition: 0.08s; white-space: nowrap; flex-shrink: 0; transform: scale(1); box-shadow: none; background: rgb(17, 17, 17); color: rgb(102, 102, 102);"
+            type="button"
+          >
+            Cancel
+          </button>
+          <button
+            style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 41px; width: auto; padding: 0px 14px; border-radius: 6px; border: 1px solid rgb(34, 34, 34); font-size: 14px; font-weight: 500; font-family: Geist, Inter, system-ui, sans-serif; letter-spacing: 0.01em; cursor: pointer; opacity: 1; transition: 0.08s; white-space: nowrap; flex-shrink: 0; transform: scale(1); box-shadow: none; background: rgb(17, 17, 17); color: rgb(102, 102, 102);"
+            type="button"
+          >
+            Reload from disk
+          </button>
+          <button
+            style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 41px; width: auto; padding: 0px 14px; border-radius: 6px; border: 1px solid rgb(245, 158, 11); font-size: 14px; font-weight: 500; font-family: Geist, Inter, system-ui, sans-serif; letter-spacing: 0.01em; cursor: pointer; opacity: 1; transition: 0.08s; white-space: nowrap; flex-shrink: 0; transform: scale(1); box-shadow: rgba(237, 237, 237, 0.28) 0px 0px 0px 2px; background: rgb(245, 158, 11); color: rgb(0, 0, 0);"
+            type="button"
+          >
+            Overwrite
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`Overlays > renders a context menu 1`] = `
+<body>
+  <div />
+  <div
+    data-overlay="context-menu"
+    role="menu"
+    style="position: fixed; top: 60px; left: 40px; z-index: 50; background: rgb(17, 17, 17); border: 1px solid rgb(51, 51, 51); border-radius: 8px; padding: 4px 0px; min-width: 160px; box-shadow: rgba(0, 0, 0, 0.7) 0px 8px 40px;"
+  >
+    <button
+      role="menuitem"
+      style="display: flex; align-items: center; width: 100%; padding: 0px 12px; height: 32px; border: medium; background: none; color: rgb(237, 237, 237); font-size: 14px; text-align: left; cursor: pointer; transition: 0.08s; box-shadow: rgba(237, 237, 237, 0.28) 0px 0px 0px 2px;"
+      type="button"
+    >
+      Edit Color
+    </button>
+    <button
+      role="menuitem"
+      style="display: flex; align-items: center; width: 100%; padding: 0px 12px; height: 32px; border: medium; background: none; color: rgb(239, 68, 68); font-size: 14px; text-align: left; cursor: pointer; transition: 0.08s; box-shadow: none;"
+      type="button"
+    >
+      Delete Color
+    </button>
+  </div>
+</body>
+`;
+
+exports[`Overlays > renders toasts for every type 1`] = `
+<div>
+  <div
+    style="position: fixed; bottom: 24px; right: 24px; display: flex; flex-direction: column; gap: 7px; z-index: 60; pointer-events: none;"
+  >
+    <div
+      style="display: flex; align-items: center; gap: 12px; padding: 12px 17px; background: rgb(17, 17, 17); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(34, 34, 34) rgb(34, 34, 34) rgb(34, 34, 34) rgb(34, 197, 94); border-image: none; border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.6) 0px 4px 16px; max-width: 380px; pointer-events: auto;"
+    >
+      <div
+        style="flex-shrink: 0; color: rgb(34, 197, 94);"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="14"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="14"
+        >
+          <path
+            d="M3 8.5l3 3 7-7"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.4"
+          />
+        </svg>
+      </div>
+      <span
+        style="flex: 1 1 0%; font-size: 14px; color: rgb(237, 237, 237); line-height: 1.4; word-break: break-word;"
+      >
+        Saved particle.vpcf
+      </span>
+      <button
+        aria-label="Dismiss notification"
+        style="background: none; border: medium; cursor: pointer; color: rgb(61, 61, 61); padding: 0px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 4px; box-shadow: none;"
+        title="Dismiss"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="11"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="11"
+        >
+          <path
+            d="M3 3l10 10M13 3L3 13"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      style="display: flex; align-items: center; gap: 12px; padding: 12px 17px; background: rgb(17, 17, 17); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(34, 34, 34) rgb(34, 34, 34) rgb(34, 34, 34) rgb(239, 68, 68); border-image: none; border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.6) 0px 4px 16px; max-width: 380px; pointer-events: auto;"
+    >
+      <div
+        style="flex-shrink: 0; color: rgb(239, 68, 68);"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="14"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="14"
+        >
+          <path
+            d="M3 3l10 10M13 3L3 13"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+      <span
+        style="flex: 1 1 0%; font-size: 14px; color: rgb(237, 237, 237); line-height: 1.4; word-break: break-word;"
+      >
+        Could not save file
+      </span>
+      <button
+        aria-label="Dismiss notification"
+        style="background: none; border: medium; cursor: pointer; color: rgb(61, 61, 61); padding: 0px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 4px; box-shadow: none;"
+        title="Dismiss"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="11"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="11"
+        >
+          <path
+            d="M3 3l10 10M13 3L3 13"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      style="display: flex; align-items: center; gap: 12px; padding: 12px 17px; background: rgb(17, 17, 17); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(34, 34, 34) rgb(34, 34, 34) rgb(34, 34, 34) rgb(245, 158, 11); border-image: none; border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.6) 0px 4px 16px; max-width: 380px; pointer-events: auto;"
+    >
+      <div
+        style="flex-shrink: 0; color: rgb(245, 158, 11);"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="14"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="14"
+        >
+          <path
+            d="M8 1.5L14.5 13h-13L8 1.5z"
+            stroke="currentColor"
+            stroke-linejoin="round"
+            stroke-width="1.3"
+          />
+          <path
+            d="M8 5.5v3.5M8 10.5v.5"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.4"
+          />
+        </svg>
+      </div>
+      <span
+        style="flex: 1 1 0%; font-size: 14px; color: rgb(237, 237, 237); line-height: 1.4; word-break: break-word;"
+      >
+        2 groups failed
+      </span>
+      <button
+        aria-label="Dismiss notification"
+        style="background: none; border: medium; cursor: pointer; color: rgb(61, 61, 61); padding: 0px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 4px; box-shadow: none;"
+        title="Dismiss"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="11"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="11"
+        >
+          <path
+            d="M3 3l10 10M13 3L3 13"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      style="display: flex; align-items: center; gap: 12px; padding: 12px 17px; background: rgb(17, 17, 17); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(34, 34, 34) rgb(34, 34, 34) rgb(34, 34, 34) rgb(102, 102, 102); border-image: none; border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.6) 0px 4px 16px; max-width: 380px; pointer-events: auto;"
+    >
+      <div
+        style="flex-shrink: 0; color: rgb(102, 102, 102);"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="14"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="14"
+        >
+          <path
+            d="M13 8A5 5 0 1 1 11.5 4.5"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.4"
+          />
+          <path
+            d="M13 2v3h-3"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.4"
+          />
+        </svg>
+      </div>
+      <span
+        style="flex: 1 1 0%; font-size: 14px; color: rgb(237, 237, 237); line-height: 1.4; word-break: break-word;"
+      >
+        Applied #FF0000
+      </span>
+      <button
+        aria-label="Dismiss notification"
+        style="background: none; border: medium; cursor: pointer; color: rgb(61, 61, 61); padding: 0px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 4px; box-shadow: none;"
+        title="Dismiss"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          fill="none"
+          focusable="false"
+          height="11"
+          style="flex-shrink: 0;"
+          viewBox="0 0 16 16"
+          width="11"
+        >
+          <path
+            d="M3 3l10 10M13 3L3 13"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+`;
