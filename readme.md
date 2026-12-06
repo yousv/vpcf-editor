@@ -18,7 +18,7 @@ VPCF Editor edits colors in Deadlock `.vpcf` particle files. Open a folder, pick
 
 ## Install
 
-Download the installer for Windows from the [v1.0.0 release](https://github.com/yousv/vpcf-editor/releases/tag/v1.0.0). Both NSIS and MSI installers are published.
+Download the portable exe for Windows from the [v1.0.0 release](https://github.com/yousv/vpcf-editor/releases/tag/v1.0.0).
 
 ## Build
 
@@ -29,7 +29,7 @@ npm run build
 npm run tauri -- build
 ```
 
-Requires [Node.js](https://nodejs.org) and [Rust](https://rustup.rs). Installers are written to `src-tauri/target/release/bundle`.
+Requires [Node.js](https://nodejs.org) and [Rust](https://rustup.rs). EXE is written to `src-tauri/target/release/`.
 
 `npm run dev` starts the web frontend only. Use `npm run tauri dev` for the Tauri window.
 
